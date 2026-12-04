@@ -1,498 +1,39 @@
 {
-  "generatedAt": "2026-11-17T21:01:01.600127+00:00",
+  "generatedAt": "2026-12-04T13:15:18.531216+00:00",
   "region": "br-pi",
-  "count": 10,
+  "count": 3,
   "items": [
     {
-      "id": "bsky_3n2jxdexez22o",
+      "id": "bsky_3n3ts6nbqbk2s",
       "rank": 1,
-      "title": "Piauí desenvolve SoberanIA, primeiro modelo de IA em português no Brasil",
-      "label": "SoberanIA · Modelo de IA em português",
-      "context": "O Piauí desenvolveu o SoberanIA, considerado o primeiro modelo de grande escala de inteligência artificial criado 100% em língua portuguesa no Brasil. O modelo é treinado com cerca de 500 bilhões de tokens em português a partir de documentos oficiais do SEI e destina-se a prefeituras, estados e órgãos públicos.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/akaishiri.bsky.social/post/3n2jxdexez22o",
-      "createdAt": "2026-11-17T21:10:34.949000+00:00",
-      "rawScore": 0.9,
-      "relevanceScore": 1.0,
-      "suggestedRadius": 96.0,
-      "imageUrl": "assets/images/bsky_3n2jxdexez22o_reddit.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2jxdexez22o_reddit_thumb.jpg",
-      "category": "tech",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "pIAuí O Piauí desenvolveu o SoberanIA,considerado o primeiro modelo de grande escala de inteligência artificial criado 100% em língua portuguesa no Brasil. Um modelo de linguagem generativo treinado com cerca de 500 bilhões de tokens em português alimentado por documentos oficiais do (continua)",
-          "url": "https://bsky.app/profile/akaishiri.bsky.social/post/3n2jxdexez22o",
-          "subreddit": "bsky_pi"
-        },
-        {
-          "title": "O Piauí desenvolveu o SoberanIA O primeiro modelo de grande escala de inteligência artificial criado 100% em língua portuguesa no Brasil. Destina-se a prefeituras, estados e órgãos públicos para compreender a legislação e os processos administrativos brasileiros sem enviar... Por @JeitoNordestino",
-          "url": "https://bsky.app/profile/hiltonbastos.bsky.social/post/3n253zsegic2j",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "O SoberanIA marca um passo concreto de inovação saindo do Piauí, com potencial para órgãos públicos acessarem tecnologia nacional sem depender de servidores estrangeiros.",
-          "source": "sintese",
-          "evidence": [
-            4,
-            5,
-            7
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "Ainda não dá para saber se o SoberanIA é realmente uma boa notícia ou apenas mais uma promessa sem resultados práticos comprovados.",
-          "source": "sintese",
-          "evidence": [
-            8
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "O Brasil já teve iniciativas de IA antes, como o robô Ed da Petrobras, e é preciso acompanhar se o SoberanIA vai de fato se sustentar.",
-          "source": "sintese",
-          "evidence": [
-            9
-          ],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2jn5vdidc2h",
-      "rank": 2,
-      "title": "Lula convoca reunião com Rui Costa e outros para formar governo",
-      "label": "Reunião Lula sobre formação do governo",
-      "context": "Lula convocou uma reunião com Rui Costa, Rafael Fonteles e Camilo Santana para debater a formação do governo no quarto mandato. Lula segue reunido com Geraldo Alckmin e Bruno Moretti.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/blogdonoblat.bsky.social/post/3n2jn5vdidc2h",
-      "createdAt": "2026-11-17T18:08:24.145000+00:00",
-      "rawScore": 0.6451298584006208,
-      "relevanceScore": 0.7451298584006207,
-      "suggestedRadius": 87.79,
-      "imageUrl": "assets/images/bsky_3n2jn5vdidc2h_uns.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2jn5vdidc2h_uns_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "Lula convocou uma reunião com o senador eleito pela Bahia, Rui Costa, o governador reeleito do Piauí, Rafael Fonteles, e Camilo Santana para debater a formação do governo no quarto mandato. Lula segue reunido com vice-presidente Geraldo Alckmin e com o ministro do Planejamento, Bruno Moretti.",
-          "url": "https://bsky.app/profile/blogdonoblat.bsky.social/post/3n2jn5vdidc2h",
-          "subreddit": "bsky_pi"
-        },
-        {
-          "title": "O governador do Piauí, que se formou em matemática em dois anos e com todas as notas 10",
-          "url": "https://bsky.app/profile/munky.bsky.social/post/3n2dwxkvs622z",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "Lula está reunindo lideranças regionais como Rui Costa e Rafael Fonteles para montar um governo com apoio amplo no quarto mandato.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "Rui Costa não faz parte da boa ala do PT e Lula deveria abrir mão dele nas discussões sobre o novo governo.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "A insistência de Lula em incluir Rui Costa nas reuniões levanta dúvidas sobre os critérios de escolha para o governo.",
-          "source": "sintese",
-          "evidence": [
-            3
-          ],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2hp7w6rls2v",
-      "rank": 3,
-      "title": "O Piauí avança na educação. No futuro isso o levará bem mais acima do que está.",
-      "label": "Avanço educacional no Piauí",
-      "context": "Um post afirma que o Piauí avança na educação. No futuro isso pode posicionar o estado melhor do que está atualmente.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/fabridosreis.bsky.social/post/3n2hp7w6rls2v",
-      "createdAt": "2026-11-16T23:40:04.047000+00:00",
-      "rawScore": 0.3001590546766841,
-      "relevanceScore": 0.3001590546766841,
-      "suggestedRadius": 68.87,
-      "imageUrl": "assets/images/bsky_3n2hp7w6rls2v_reddit.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2hp7w6rls2v_reddit_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "O PIAUÍ AVANÇA NA EDUCAÇÃO. NO FUTURO ISSO O LEVARÁ BEM MAIS ACIMA DO QUE ESTÁ.",
-          "url": "https://bsky.app/profile/fabridosreis.bsky.social/post/3n2hp7w6rls2v",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "Fonteneles parece ser um cara porreta e torço para que faça um bom mandato no Piauí.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "A Globo deveria prestar atenção nessa notícia para criar novelas que mostrem o Nordeste atual.",
-          "source": "sintese",
-          "evidence": [
-            1
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "Falou em Piauí, lembro da homenagem no filme com a personagem Major Serpinia Teresa de Bragança.",
-          "source": "sintese",
-          "evidence": [
-            3
-          ],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2jpbn55gk2t",
-      "rank": 4,
-      "title": "Mandando anúncio de Robert Pattinson como Ministro da Fazenda no e-mail da piauí",
-      "label": "Anúncio fictício de Pattinson como ministro",
-      "context": "Alguém enviou um e-mail à piauí Herald com o anúncio de Robert Pattinson no papel de Ministro da Fazenda e emitiu nota de serviço. A ação simula o envio de uma notícia oficial sobre nomeação ministerial.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/umarel.bsky.social/post/3n2jpbn55gk2t",
-      "createdAt": "2026-11-17T18:46:16.448000+00:00",
-      "rawScore": 0.23074540372921204,
-      "relevanceScore": 0.23074540372921204,
-      "suggestedRadius": 64.82,
-      "imageUrl": "assets/images/bsky_3n2jpbn55gk2t_uns.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2jpbn55gk2t_uns_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "Mandando “Robert Pattinson é anunciado no papel de Ministro da Fazenda” no e-mail da piauí Herald e emitindo nota de serviço",
-          "url": "https://bsky.app/profile/umarel.bsky.social/post/3n2jpbn55gk2t",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "Enviar esse e-mail satírico mostra como é simples criar uma nota de serviço falsa e revela a facilidade de simular comunicados oficiais.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "Inventar um anúncio de ministro em nome da piauí Herald corre o risco de espalhar confusão sobre nomeações reais do governo.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "O post descreve apenas o ato de redigir e enviar um e-mail com conteúdo inventado sobre o Ministério da Fazenda.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2gonmvyo22i",
-      "rank": 5,
-      "title": "Tá foda esse bro, pelo menos em Teresina tá chovendo esses últimos dias por algum motivo",
-      "label": "Chuva em Teresina nos últimos dias",
-      "context": "Um post menciona que está chovendo em Teresina nos últimos dias. O segundo episódio do Foro de Teresina atraiu comentários sobre excessos fiscalistas.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/bjussy.bsky.social/post/3n2gonmvyo22i",
-      "createdAt": "2026-11-16T13:57:06.442000+00:00",
-      "rawScore": 0.03687771111284041,
-      "relevanceScore": 0.13687771111284042,
-      "suggestedRadius": 58.2,
-      "imageUrl": "assets/images/bsky_3n2gonmvyo22i_uns.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2gonmvyo22i_uns_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "ta foda esse b.r.o bró, pelo menos aq em teresina ta chuvendo esses ultimos dias por algum motivo",
-          "url": "https://bsky.app/profile/bjussy.bsky.social/post/3n2gonmvyo22i",
-          "subreddit": "bsky_pi"
-        },
-        {
-          "title": "Já é o segundo episódio do Foro de Teresina que os comentários estão tomados pelo chororó contra os \"excessos fiscalistas\" Fico curioso se isso tem algum impacto real na audiência",
-          "url": "https://bsky.app/profile/arthursemtavola.bsky.social/post/3n27rlkixs22w",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "Cancelamentos nas redes não impediram a Tabata Amaral de conseguir mais votos em todas as eleições seguintes.",
-          "source": "sintese",
-          "evidence": [
-            1
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "Defender que o governo não gaste mais do que arrecada logo será tratado como crime.",
-          "source": "sintese",
-          "evidence": [
-            3
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "Com esse calor do carai o Nino já chegou na fase adulta.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2jgegklbc2e",
-      "rank": 6,
-      "title": "Aqui no Piauí só o PT é bem organizado e forte, por incrível que pareça pegou o vácuo deixado pelo extinto PFL",
-      "label": "Organização do PT no Piauí",
-      "context": "Um post afirma que no Piauí apenas o PT mantém estrutura organizada e forte. O partido ocupou o espaço deixado após a extinção do PFL.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/laagomes.bsky.social/post/3n2jgegklbc2e",
-      "createdAt": "2026-11-17T16:06:47.247000+00:00",
-      "rawScore": 0.12173616238921774,
-      "relevanceScore": 0.12173616238921774,
-      "suggestedRadius": 56.93,
-      "imageUrl": "assets/images/bsky_3n2jgegklbc2e_uns.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2jgegklbc2e_uns_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "Aqui no Piauí só o PT é bem organizado e forte, por incrível que pareça pegou o vácuo deixado pelo extinto PFL",
-          "url": "https://bsky.app/profile/laagomes.bsky.social/post/3n2jgegklbc2e",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "O PT soube ocupar o espaço vazio no Piauí depois que o PFL desapareceu e hoje é o único partido com estrutura real no estado.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "A afirmação de que só o PT é organizado no Piauí ignora outros partidos que também mantêm presença local mesmo sem a estrutura do antigo PFL.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "A força do PT no Piauí pode estar ligada ao vácuo deixado pelo PFL, mas depende de como outros partidos se reorganizaram desde então.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n2egpfrphc2p",
-      "rank": 7,
-      "title": "Graças ao investimento público",
-      "label": "Investimento público gera resultados",
-      "context": "Uma publicação atribui um resultado positivo ao investimento público. A informação aparece em uma notícia de novembro de 2026.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/coletivoosfofos.bsky.social/post/3n2egpfrphc2p",
-      "createdAt": "2026-11-15T16:29:39.841000+00:00",
-      "rawScore": 0.0750442822838246,
-      "relevanceScore": 0.0750442822838246,
-      "suggestedRadius": 52.44,
-      "imageUrl": "assets/images/bsky_3n2egpfrphc2p_reddit.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n2egpfrphc2p_reddit_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "Graças ao investimento público. piauihoje.com/noticias/eco...",
-          "url": "https://bsky.app/profile/coletivoosfofos.bsky.social/post/3n2egpfrphc2p",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "O investimento público viabilizou conquistas concretas que beneficiam a população local.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "Dar crédito só ao investimento público pode esconder ineficiências ou desperdícios no uso dos recursos.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "O resultado depende de como o investimento público foi aplicado e de outros fatores presentes.",
-          "source": "sintese",
-          "evidence": [],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n24n6isfpk2w",
-      "rank": 8,
-      "title": "Piauí fez matéria sobre música \"Tariflavio Bolsonaro na cabeça do meu pau\"",
-      "label": "Piauí publica matéria sobre paródia musical",
-      "context": "A revista Piauí publicou uma matéria sobre a música \"Tariflavio Bolsonaro na cabeça do meu pau\". A publicação foi retirada do ar depois.",
-      "source": "bluesky",
-      "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/eruilluviel.bsky.social/post/3n24n6isfpk2w",
-      "createdAt": "2026-11-12T14:04:07.077000+00:00",
-      "rawScore": 0.07050246085713821,
-      "relevanceScore": 0.07050246085713821,
-      "suggestedRadius": 51.93,
-      "imageUrl": "assets/images/bsky_3n24n6isfpk2w_wiki.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n24n6isfpk2w_wiki_thumb.jpg",
-      "category": "geopolitica",
-      "region": "br-pi",
-      "sources": [
-        {
-          "title": "A Piauí fez uma matéria sobre a música \"Tariflavio Bolsonaro na cabeça do meu pau\" kkkkkk",
-          "url": "https://bsky.app/profile/eruilluviel.bsky.social/post/3n24n6isfpk2w",
-          "subreddit": "bsky_pi"
-        }
-      ],
-      "opinions": [
-        {
-          "id": "op1",
-          "tone": "positive",
-          "text": "A paródia nacional da versão original sobre ACM Neto representa uma adaptação criativa que merece ser reconhecida pela sua origem clara.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "A reportagem da Piauí deixou de lado a origem da música e não explorou como ela funciona como paródia de outra versão conhecida.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "A matéria saiu do ar após a publicação, o que limitou o acesso ao conteúdo que havia sido disponibilizado.",
-          "source": "sintese",
-          "evidence": [
-            4
-          ],
-          "votes": 0
-        }
-      ],
-      "enrichedBy": "grok-3-mini",
-      "promptVersion": 2
-    },
-    {
-      "id": "bsky_3n27bchi3bk25",
-      "rank": 9,
-      "title": "bunitinha que vo tatuar esse fim de semana, tenho recebido muita encomenda de doguinhos fiapo de manga, amoeles ✨ tenho 2 vagas p/ Goiânia semana que vem *rolando lista de espera p/BSB e SP* aaah e fevereiro tô de volta pra visitar minha família, vo abrir 3 vaguinhas pra tatuar em Teresina/Piauí",
+      "title": "Piauí, o único Estado do Brasil que vai pagar 14º salário para professores. Sabe qual o Partido do Governador: PT.",
       "label": "",
       "context": "",
       "source": "bluesky",
       "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/iaanks.bsky.social/post/3n27bchi3bk25",
-      "createdAt": "2026-11-13T15:09:39.079000+00:00",
-      "rawScore": 0.040206760143561664,
-      "relevanceScore": 0.040206760143561664,
-      "suggestedRadius": 48.03,
-      "imageUrl": "assets/images/bsky_3n27bchi3bk25_reddit.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n27bchi3bk25_reddit.jpg",
+      "permalink": "https://bsky.app/profile/akaishiri.bsky.social/post/3n3ts6nbqbk2s",
+      "createdAt": "2026-12-04T12:30:08.243000+00:00",
+      "rawScore": 0.9,
+      "relevanceScore": 1.0,
+      "suggestedRadius": 96.0,
+      "imageUrl": "assets/images/bsky_3n3ts6nbqbk2s_reddit.jpg",
+      "imageThumbUrl": "assets/images/bsky_3n3ts6nbqbk2s_reddit.jpg",
       "category": "geopolitica",
       "region": "br-pi",
       "sources": [
         {
-          "title": "bunitinha que vo tatuar esse fim de semana, tenho recebido muita encomenda de doguinhos fiapo de manga, amoeles ✨ tenho 2 vagas p/ Goiânia semana que vem *rolando lista de espera p/BSB e SP* aaah e fevereiro tô de volta pra visitar minha família, vo abrir 3 vaguinhas pra tatuar em Teresina/Piauí",
-          "url": "https://bsky.app/profile/iaanks.bsky.social/post/3n27bchi3bk25",
+          "title": "Piauí, o único Estado do Brasil que vai pagar 14º salário para professores. Sabe qual o Partido do Governador: PT.",
+          "url": "https://bsky.app/profile/akaishiri.bsky.social/post/3n3ts6nbqbk2s",
+          "subreddit": "bsky_pi"
+        },
+        {
+          "title": "Rafael Fonteles, governador do Piauí, anunciou que todos os profissionais da educação receberão o 14º salário! Uma forma de reconhecer e valorizar todos aqueles que contribuíram para que o estado alcançasse o 2º lugar no IDEB.",
+          "url": "https://bsky.app/profile/marcianobrito.bsky.social/post/3n3nynruak22t",
+          "subreddit": "bsky_pi"
+        },
+        {
+          "title": "O governador do Piauí, Rafael Fonteles (PT), anunciou nesta terça (1º) o pagamento do 14º salário para todos os 41 mil profissionais da rede estadual de educação, incluindo servidores de 585 escolas públicas estaduais... Por @rafaelfonteles.bsky.social Via @pragmatismopolitico.com.br.web.brid.gy",
+          "url": "https://bsky.app/profile/hiltonbastos.bsky.social/post/3n3sgm36hek2t",
           "subreddit": "bsky_pi"
         }
       ],
@@ -501,63 +42,59 @@
       "promptVersion": 2
     },
     {
-      "id": "bsky_3n277mjtfqs2d",
-      "rank": 10,
-      "title": "Crânio da preguiça gigante Eremotherium laurillardi encontrado na Serra da Capivara em exposição",
-      "label": "Fóssil de Eremotherium laurillardi exposto",
-      "context": "Um crânio de preguiça gigante Eremotherium laurillardi foi encontrado na Serra da Capivara, Piauí, e está em exposição no Museu da Natureza. O fóssil mede cerca de setenta centímetros e pertence a um animal de cinco metros.",
+      "id": "bsky_3n3nlojmdis2t",
+      "rank": 2,
+      "title": "Em 2022,a piauí narrou um história violenta:como Eunício de Oliveira (com carreira parlamentar construída no Ceará) usou toda a sua influência e seu poder político e econômico para enfrentar uma família que se recusou a lhe vender duas fazendas, no interior de Goiás. piaui.uol.com.br/web/uma-hist...",
+      "label": "",
+      "context": "",
       "source": "bluesky",
       "subreddit": "bsky_pi",
-      "permalink": "https://bsky.app/profile/cisneros.bsky.social/post/3n277mjtfqs2d",
-      "createdAt": "2026-11-13T14:39:27.677000+00:00",
-      "rawScore": 0.039574104208701825,
-      "relevanceScore": 0.039574104208701825,
-      "suggestedRadius": 47.94,
-      "imageUrl": "assets/images/bsky_3n277mjtfqs2d_reddit.jpg",
-      "imageThumbUrl": "assets/images/bsky_3n277mjtfqs2d_reddit_thumb.jpg",
+      "permalink": "https://bsky.app/profile/nandabel23.bsky.social/post/3n3nlojmdis2t",
+      "createdAt": "2026-12-02T01:17:48.246000+00:00",
+      "rawScore": 0.08144422515049185,
+      "relevanceScore": 0.07404020468226531,
+      "suggestedRadius": 52.33,
+      "imageUrl": "assets/images/bsky_3n3nlojmdis2t_reddit.jpg",
+      "imageThumbUrl": "assets/images/bsky_3n3nlojmdis2t_reddit.jpg",
       "category": "geopolitica",
       "region": "br-pi",
       "sources": [
         {
-          "title": "Crânio da preguiça gigante Eremotherium laurillardi, encontrado na região da Serra da Capivara, Piauí. Em exposição no Museu da Natureza. #FossilFriday",
-          "url": "https://bsky.app/profile/cisneros.bsky.social/post/3n277mjtfqs2d",
+          "title": "Em 2022,a piauí narrou um história violenta:como Eunício de Oliveira (com carreira parlamentar construída no Ceará) usou toda a sua influência e seu poder político e econômico para enfrentar uma família que se recusou a lhe vender duas fazendas, no interior de Goiás. piaui.uol.com.br/web/uma-hist...",
+          "url": "https://bsky.app/profile/nandabel23.bsky.social/post/3n3nlojmdis2t",
           "subreddit": "bsky_pi"
         }
       ],
-      "opinions": [
+      "opinions": [],
+      "enrichedBy": "",
+      "promptVersion": 2
+    },
+    {
+      "id": "bsky_3n3qxdyavfs2j",
+      "rank": 3,
+      "title": "Cadê a chuva? É tão fininha que a gente mal vê. Teresina precisa fazer um curso de chuva com Curitiba 🌧️",
+      "label": "",
+      "context": "",
+      "source": "bluesky",
+      "subreddit": "bsky_pi",
+      "permalink": "https://bsky.app/profile/galovasco.bsky.social/post/3n3qxdyavfs2j",
+      "createdAt": "2026-12-03T09:24:35.243000+00:00",
+      "rawScore": 0.0700935877210732,
+      "relevanceScore": 0.06372144338279381,
+      "suggestedRadius": 51.15,
+      "imageUrl": null,
+      "imageThumbUrl": "",
+      "category": "geopolitica",
+      "region": "br-pi",
+      "sources": [
         {
-          "id": "op1",
-          "tone": "positive",
-          "text": "O crânio de setenta centímetros revela o tamanho impressionante dessa preguiça antiga de cinco metros.",
-          "source": "sintese",
-          "evidence": [
-            1
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op2",
-          "tone": "negative",
-          "text": "A exposição não esclarece se essas preguiças antigas eram agressivas ou tranquilas.",
-          "source": "sintese",
-          "evidence": [
-            2
-          ],
-          "votes": 0
-        },
-        {
-          "id": "op3",
-          "tone": "neutral",
-          "text": "O fóssil permite medir o tamanho do animal mas deixa em aberto seu comportamento.",
-          "source": "sintese",
-          "evidence": [
-            1,
-            2
-          ],
-          "votes": 0
+          "title": "Cadê a chuva? É tão fininha que a gente mal vê. Teresina precisa fazer um curso de chuva com Curitiba 🌧️",
+          "url": "https://bsky.app/profile/galovasco.bsky.social/post/3n3qxdyavfs2j",
+          "subreddit": "bsky_pi"
         }
       ],
-      "enrichedBy": "grok-3-mini",
+      "opinions": [],
+      "enrichedBy": "",
       "promptVersion": 2
     }
   ]
