@@ -1,6 +1,454 @@
 {
-  "generatedAt": "2026-12-11T05:33:52.542289+00:00",
+  "generatedAt": "2026-12-12T05:31:46.657389+00:00",
   "region": "global",
-  "count": 0,
-  "items": []
+  "count": 7,
+  "items": [
+    {
+      "id": "bsky_3n4h2g7acfk2a",
+      "rank": 1,
+      "title": "Ou invertendo, Vance e Musk soam exatamente como esses atiradores de supremacia branca",
+      "label": "Vance e Musk comparados a atiradores",
+      "context": "Posts no Bluesky afirmam que a retórica de Vance e Musk é indistinguível da de atiradores de supremacia branca, como o atirador de mesquita. A comparação aparece em discussões sobre discursos que repetem teorias de substituição étnica.",
+      "source": "bluesky",
+      "subreddit": "bsky_global",
+      "permalink": "https://bsky.app/profile/jamellebouie.net/post/3n4h2g7acfk2a",
+      "createdAt": "2026-12-12T04:18:04.946000+00:00",
+      "rawScore": 0.9,
+      "relevanceScore": 1.0,
+      "suggestedRadius": 96.0,
+      "imageUrl": "assets/images/bsky_3n4h2g7acfk2a_reddit.jpg",
+      "imageThumbUrl": "assets/images/bsky_3n4h2g7acfk2a_reddit_thumb.jpg",
+      "category": "geopolitica",
+      "region": "global",
+      "sources": [
+        {
+          "title": "or to flip it, Vance and Musk sound exactly like these white power shooters",
+          "url": "https://bsky.app/profile/jamellebouie.net/post/3n4h2g7acfk2a",
+          "subreddit": "bsky_global"
+        },
+        {
+          "title": "This rhetoric from the mosque shooter is indistinguishable from Elon Musk or JD Vance.",
+          "url": "https://bsky.app/profile/joelhs.bsky.social/post/3n4gj4cgxus2s",
+          "subreddit": "bsky_global"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "Vance e Musk repetem ideias que aparecem em manifestos de atiradores supremacistas, alinhando-se com teorias de substituição que já motivaram assassinatos.",
+          "source": "sintese",
+          "evidence": [
+            2,
+            5,
+            11
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "Equiparar Vance e Musk a assassinos ignora que eles não cometem violência direta, mesmo repetindo retórica problemática de outros republicanos.",
+          "source": "sintese",
+          "evidence": [
+            36
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "A teoria da substituição étnica já foi aplicada por brancos contra outros grupos ao longo da história, e não apenas contra eles.",
+          "source": "sintese",
+          "evidence": [
+            15
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "hn_50852005",
+      "rank": 2,
+      "title": "Dario Amodei quer destruir LLMs abertos pela TRACE Act?",
+      "label": "TRACE Act e LLMs abertos",
+      "context": "Dario Amodei é questionado por supostamente querer acabar com LLMs abertos via a TRACE Act. A proposta envolve regulação que pode afetar modelos de peso aberto nos EUA.",
+      "source": "hackernews",
+      "subreddit": "hackernews",
+      "permalink": "https://news.ycombinator.com/item?id=50852005",
+      "createdAt": "2026-12-11T12:28:05+00:00",
+      "rawScore": 0.6435976186310115,
+      "relevanceScore": 0.9935976186310115,
+      "suggestedRadius": 95.81,
+      "imageUrl": "assets/images/hn_50852005_reddit.jpg",
+      "imageThumbUrl": "assets/images/hn_50852005_reddit_thumb.jpg",
+      "category": "tech",
+      "region": "global",
+      "sources": [
+        {
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://news.ycombinator.com/item?id=50852005",
+          "subreddit": "hackernews"
+        },
+        {
+          "title": "TIME announced Dario Amodei as Person of the Year and meanwile these guys went around the freaking moon? — C'mon. — #TIME #PersonOfTheYear #space #artemis #NASA #CSA",
+          "url": "https://mstdn.ca/@chad/117770450943272741",
+          "subreddit": "masto_global"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "Empresas americanas como Amazon, Meta e Nvidia têm interesse econômico em manter LLMs de peso aberto domésticos, mesmo sob regras de KYC.",
+          "source": "sintese",
+          "evidence": [
+            6
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "Essas pessoas odeiam o livre mercado e buscam apenas um controle total sobre a concorrência o mais rápido possível.",
+          "source": "sintese",
+          "evidence": [
+            7
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "Modelos abertos surgem porque é difícil convencer usuários a adotar versões fechadas quando existem alternativas baratas e equivalentes.",
+          "source": "sintese",
+          "evidence": [
+            8
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "masto_mastodonsocial_117771505851909971",
+      "rank": 3,
+      "title": "Conta supostamente britânica de extrema-direita posta em russo no X",
+      "label": "Post em russo de conta extremista",
+      "context": "Uma conta supostamente britânica posta diariamente sobre imigração para 43.200 usuários no X. Um post recente apareceu em russo.",
+      "source": "mastodon",
+      "subreddit": "masto_global",
+      "permalink": "https://mastodon.social/@randahl/117771505851909971",
+      "createdAt": "2026-12-12T04:42:45.365000+00:00",
+      "rawScore": 0.6202899144423775,
+      "relevanceScore": 0.9702899144423774,
+      "suggestedRadius": 95.1,
+      "imageUrl": "assets/images/masto_mastodonsocial_117771505851909971_reddit.jpg",
+      "imageThumbUrl": "assets/images/masto_mastodonsocial_117771505851909971_reddit_thumb.jpg",
+      "category": "geopolitica",
+      "region": "global",
+      "sources": [
+        {
+          "title": "Picture 1: Over on Elon Musk's disinformation platform, a supposedly British far-right account posts negative posts about immigration every day to 43,200 users. — Picture 2: Yesterday, a user took this screenshot of a post from them, which was posted in Russian — likely because the person working th",
+          "url": "https://mastodon.social/@randahl/117771505851909971",
+          "subreddit": "masto_global"
+        },
+        {
+          "title": "So, the Trump administration wants to know which Bluesky users are criticizing its mass deportation campaign? I'll simplify it for them. And once again, Fuck ICE. 👋😏🖕",
+          "url": "https://bsky.app/profile/kristenwixx.bsky.social/post/3n4gp6d3hdk2p",
+          "subreddit": "bsky_global"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "Bluesky users have every right to criticize ICE actions and mass deportations as part of free speech in a democracy.",
+          "source": "sintese",
+          "evidence": [
+            4,
+            17
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "The administration wastes taxpayer money trying to identify critics instead of focusing on actual policy work.",
+          "source": "sintese",
+          "evidence": [
+            22
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "It would be simpler to list who is not criticizing the deportations since most users seem to oppose them.",
+          "source": "sintese",
+          "evidence": [
+            11,
+            33
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "hn_50857431",
+      "rank": 4,
+      "title": "GPT-6.3 Astra",
+      "label": "Lançamento do GPT-6.3 Astra",
+      "context": "O Google lançou o GPT-6.3 Astra. Usuários comparam seu desempenho e limites de uso com modelos como Neon e Claude.",
+      "source": "hackernews",
+      "subreddit": "hackernews",
+      "permalink": "https://news.ycombinator.com/item?id=50857431",
+      "createdAt": "2026-12-11T18:57:48+00:00",
+      "rawScore": 0.9,
+      "relevanceScore": 0.9,
+      "suggestedRadius": 92.92,
+      "imageUrl": "assets/images/hn_50857431_wiki.jpg",
+      "imageThumbUrl": "assets/images/hn_50857431_wiki_thumb.jpg",
+      "category": "tech",
+      "region": "global",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "subreddit": "hackernews"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "Neon entrega o melhor custo-benefício entre as assinaturas de IA e permite resolver problemas complexos que outros modelos não conseguem.",
+          "source": "sintese",
+          "evidence": [
+            14,
+            18,
+            29
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "O risco de banimento por uso de harnesses não autorizados e as cotas reduzidas tornam o serviço da Google pouco confiável para uso intenso.",
+          "source": "sintese",
+          "evidence": [
+            5,
+            10,
+            20
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "Neon se destaca em tarefas técnicas e geração de código, mas Opus 5.5 continua mais prático no dia a dia para muitos usuários.",
+          "source": "sintese",
+          "evidence": [
+            29,
+            32,
+            39
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "hn_50861500",
+      "rank": 5,
+      "title": "Como Diplomatas Veem o Mundo",
+      "label": "Estilo de Análise Diplomática",
+      "context": "Um artigo discute o estilo de escrita usado por diplomatas americanos em cabos oficiais. Esse método usa frases curtas e neutras para descrever fatos sem viés.",
+      "source": "hackernews",
+      "subreddit": "hackernews",
+      "permalink": "https://news.ycombinator.com/item?id=50861500",
+      "createdAt": "2026-12-12T01:09:04+00:00",
+      "rawScore": 0.8504731699484906,
+      "relevanceScore": 0.8504731699484906,
+      "suggestedRadius": 91.33,
+      "imageUrl": "assets/images/hn_50861500_uns.jpg",
+      "imageThumbUrl": "assets/images/hn_50861500_uns_thumb.jpg",
+      "category": "tech",
+      "region": "global",
+      "sources": [
+        {
+          "title": "How Diplomats See the World",
+          "url": "https://news.ycombinator.com/item?id=50861500",
+          "subreddit": "hackernews"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "Diplomatas americanos produzem análises cuidadosas e baseadas em contatos locais que resistem melhor a simplificações do que reportagens comuns.",
+          "source": "sintese",
+          "evidence": [
+            3,
+            4,
+            11
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "Cortes no Departamento de Estado enfraqueceram a capacidade de coleta de informações precisas em campo por parte dos diplomatas.",
+          "source": "sintese",
+          "evidence": [
+            5,
+            6,
+            8
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "O treinamento diplomático cria um viés inevitável pela linguagem oficial exigida mesmo quando o objetivo é descrever a realidade.",
+          "source": "sintese",
+          "evidence": [
+            15,
+            16
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "masto_mastodonsocial_117771381088846305",
+      "rank": 6,
+      "title": "Jason Crow diz que falta de resposta da administração mostra arrogância",
+      "label": "Crítica de Jason Crow à inação administrativa",
+      "context": "Jason Crow, democrata do Colorado, afirmou que a administração não deu resposta nem fez investigação sobre o caso. Segundo ele, isso revela arrogância e ausência de senso de responsabilidade.",
+      "source": "mastodon",
+      "subreddit": "masto_global",
+      "permalink": "https://mastodon.social/@heidilifeldman/117771381088846305",
+      "createdAt": "2026-12-12T04:11:01.641000+00:00",
+      "rawScore": 0.85,
+      "relevanceScore": 0.85,
+      "suggestedRadius": 91.32,
+      "imageUrl": "assets/images/masto_mastodonsocial_117771381088846305_uns.jpg",
+      "imageThumbUrl": "assets/images/masto_mastodonsocial_117771381088846305_uns_thumb.jpg",
+      "category": "geopolitica",
+      "region": "global",
+      "sources": [
+        {
+          "title": "‘\"One of the most stunning aspects of all of this is the lack of any response by this administration,\" Jason Crow, a Colorado Democrat, told reporters. \"The stunning lack of response and investigation by this administration shows the hubris, and the lack of duty, and the lack of sense of responsibil",
+          "url": "https://mastodon.social/@heidilifeldman/117771381088846305",
+          "subreddit": "masto_global"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "A inação da administração não é falha, mas parte normal do sistema onde os ricos seguem seus próprios interesses geopolíticos.",
+          "source": "sintese",
+          "evidence": [
+            1,
+            3
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "Não faz sentido esperar que um lado de conspiração investigue o outro quando ambos estão envolvidos no mesmo esquema.",
+          "source": "sintese",
+          "evidence": [
+            4
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "A postura dos bilionários reflete que o Estado perdeu relevância para eles desde os anos 1970.",
+          "source": "sintese",
+          "evidence": [
+            1
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    },
+    {
+      "id": "hn_50859578",
+      "rank": 7,
+      "title": "Markdown Portátil – Uma Alternativa ao PDF",
+      "label": "Markdown Portátil como Alternativa ao PDF",
+      "context": "Um projeto propõe o Portable Markdown como alternativa ao PDF. O formato embute ativos inline e usa cabeçalho %PMD para metadados.",
+      "source": "hackernews",
+      "subreddit": "hackernews",
+      "permalink": "https://news.ycombinator.com/item?id=50859578",
+      "createdAt": "2026-12-11T21:32:56+00:00",
+      "rawScore": 0.8207319952009291,
+      "relevanceScore": 0.8207319952009291,
+      "suggestedRadius": 90.36,
+      "imageUrl": "assets/images/hn_50859578_uns.jpg",
+      "imageThumbUrl": "assets/images/hn_50859578_uns_thumb.jpg",
+      "category": "tech",
+      "region": "global",
+      "sources": [
+        {
+          "title": "Portable Markdown – A PDF Alternative",
+          "url": "https://news.ycombinator.com/item?id=50859578",
+          "subreddit": "hackernews"
+        }
+      ],
+      "opinions": [
+        {
+          "id": "op1",
+          "tone": "positive",
+          "text": "O Portable Markdown resolve um problema prático ao embutir fontes e imagens diretamente, criando arquivos prontos para distribuição sem editores extras.",
+          "source": "sintese",
+          "evidence": [
+            9,
+            10
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op2",
+          "tone": "negative",
+          "text": "Projetos como este complicam o Markdown ao adicionar sintaxe extra e metadados, quando o formato original brilha justamente pela simplicidade.",
+          "source": "sintese",
+          "evidence": [
+            18,
+            33
+          ],
+          "votes": 0
+        },
+        {
+          "id": "op3",
+          "tone": "neutral",
+          "text": "A proposta imita o cabeçalho do PDF, mas a escolha de extensão e a inclusão de YAML geram dúvidas sobre adoção por iniciantes.",
+          "source": "sintese",
+          "evidence": [
+            6,
+            11
+          ],
+          "votes": 0
+        }
+      ],
+      "enrichedBy": "grok-3-mini",
+      "promptVersion": 2
+    }
+  ]
 }
